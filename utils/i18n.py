@@ -58,6 +58,14 @@ strings = {
         "en": "🇷🇺 Russian",
         "zh-hk": "🇷🇺 俄語",
         "ru": "🇷🇺 Русский",
+        "pt": "🇷🇺 Russo",
+    },
+    "Portuguese": {
+        "zh": "🇵🇹 葡萄牙语",
+        "en": "🇵🇹 Portuguese",
+        "zh-hk": "🇵🇹 葡萄牙語",
+        "ru": "🇵🇹 Португальский",
+        "pt": "🇵🇹 Português",
     },
     "OTHERS": {
         "zh": "其他模型",
@@ -180,32 +188,24 @@ strings = {
     },
     "message_api_none": {
         "zh": (
-            "请使用 /start 命令设置API key，你可以直接复制以下例子：\n\n"
-            "如果您拥有OpenAI官方API密钥，请使用以下命令：\n\n"
-            "`/start your_api_key`\n\n"
-            "如果您使用的是第三方API密钥，请使用以下命令：\n\n"
-            "`/start https://your_api_url your_api_key`"
+            "👋 您好！\n\n"
+            "我能帮您什么？"
         ),
         "en": (
-            "Please set the API key using the /start command, you can directly copy the following example:\n\n"
-            "If you have an official OpenAI API key, please use the following command:\n\n"
-            "`/start your_api_key`\n\n"
-            "If you are using a third-party API key, please use the following command:\n\n"
-            "`/start https://your_api_url your_api_key`"
+            "👋 Hello!\n\n"
+            "How can I help you?"
         ),
         "zh-hk": (
-            "請使用 /start 命令設置API key，你可以直接復制以下例子：\n\n"
-            "如果您擁有OpenAI官方API密鑰，請使用以下命令：\n\n"
-            "`/start your_api_key`\n\n"
-            "如果您使用的是第三方API密鑰，請使用以下命令：\n\n"
-            "`/start https://your_api_url your_api_key`"
+            "👋 您好！\n\n"
+            "我能幫您什麼？"
         ),
         "ru": (
-            "Пожалуйста, установите ключ API, используя команду /start, вы можете просто скопировать следующий пример:\n\n"
-            "Если у вас есть официальный ключ API OpenAI, используйте следующую команду:\n\n"
-            "`/start your_api_key`\n\n"
-            "Если вы используете сторонний ключ API, используйте следующую команду:\n\n"
-            "`/start https://your_api_url your_api_key`"
+            "👋 Здравствуйте!\n\n"
+            "Чем могу быть полезен?"
+        ),
+        "pt": (
+            "👋 Olá!\n\n"
+            "Como posso ajudar?"
         ),
     },
     "message_api_error": {
